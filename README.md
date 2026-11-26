@@ -40,4 +40,4 @@ npm run lint     # oxlint
 - Live Kathmandu (NPT) clock in the nav
 - Fully responsive down to 390px
 
-Created & template by [bishnuneup4ne](https://github.com/bishnuneup4ne)
+Created & template by [c1pherwick](https://github.com/c1pherwick)
